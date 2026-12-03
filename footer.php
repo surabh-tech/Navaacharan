@@ -2,8 +2,8 @@
   <div class="container">
     <div class="site-footer__top">
       <div>
-        <a class="brand" href="<?= $base ?>/index.php" aria-label="Navaacharan home"><img class="brand__logo" src="<?= $base ?>/images/logo.png" alt="Navaacharan" width="376" height="52"></a>
-        <p>Building with HTTP — Honesty, Trust, Transparency &amp; Partnership. R&amp;D and software solutions, from research to deployment.</p>
+        <a class="brand" href="<?= $base ?>/index.php" aria-label="Navaacharan home"><img class="brand__logo" src="<?= $base ?>/images/logo.png?v=<?= $logo_ver ?>" alt="Navaacharan by Systematrix" width="1019" height="168"></a>
+        <p>Building with HTTPS — Honesty, Trust, Transparency, Partnership &amp; Security. R&amp;D and software solutions, from research to deployment.</p>
       </div>
 
       <div class="footer-col">
@@ -12,6 +12,7 @@
           <li><a href="<?= $base ?>/index.php">Home</a></li>
           <li><a href="<?= $base ?>/who-we-are.php">Who We Are</a></li>
           <li><a href="<?= $base ?>/services.php">Services</a></li>
+          <li><a href="<?= $base ?>/cybersecurity.php">Cybersecurity</a></li>
           <li><a href="<?= $base ?>/industries.php">Industries</a></li>
           <li><a href="<?= $base ?>/contact.php">Contact</a></li>
         </ul>
@@ -22,7 +23,7 @@
         <ul>
           <li><a href="tel:+919307958935">+91 93079 58935</a></li>
           <li><a href="mailto:info@navaacharan.com">info@navaacharan.com</a></li>
-          <li>Chhatrapati Sambhajinagar,<br>Maharashtra 431005, India</li>
+          <li>Thane, Mumbai,<br>Maharashtra, India</li>
         </ul>
       </div>
     </div>

@@ -10,7 +10,7 @@ include 'header.php';
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow">Who we are</p>
-    <h1 class="display">Research-led. <em class="serif-i">Real-world</em> ready.</h1>
+    <h1 class="display">Research-led. <em class="accent-i">Real-world</em> ready.</h1>
     <p class="lead">Founded in 2023, Navaacharan is an R&amp;D and software solutions firm that bridges the gap between research and real-world application — committed to building intelligent, scalable and reliable technology that creates lasting value.</p>
   </div>
 </section>
@@ -31,18 +31,19 @@ include 'header.php';
   </div>
 </section>
 
-<!-- ====================================================== HTTP pillars -->
+<!-- ===================================================== HTTPS pillars -->
 <section class="section section--alt">
   <div class="container">
     <div class="sec-head" data-reveal>
       <p class="eyebrow">What we stand for</p>
-      <h2 class="h2">Four pillars behind every engagement.</h2>
+      <h2 class="h2">Five pillars behind every engagement.</h2>
     </div>
     <div class="pillars" data-reveal data-reveal-delay="1">
       <div class="pillar"><h3>Honesty</h3><p>We operate with complete integrity in every client engagement — no overpromising, no shortcuts.</p></div>
       <div class="pillar"><h3>Trust</h3><p>Earned through consistent delivery across enterprise, industry and government engagements since 2022.</p></div>
       <div class="pillar"><h3>Transparency</h3><p>Clear communication and open collaboration at every step — no black boxes, no surprises.</p></div>
       <div class="pillar"><h3>Partnership</h3><p>Long-term relationships built on shared goals and mutual growth.</p></div>
+      <div class="pillar"><h3>Security</h3><p>Security is built into everything we deliver — backed by a dedicated cybersecurity practice covering VAPT, audits and compliance.</p></div>
     </div>
   </div>
 </section>
